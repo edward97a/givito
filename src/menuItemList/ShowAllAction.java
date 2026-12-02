@@ -3,11 +3,14 @@ package menuItemList;
 import model.Ad;
 import storage.AdStorageContract;
 import storage.JsonAdRepository;
+import view.ViewHelper;
 
 import java.util.List;
+import java.util.Scanner;
 
 public class ShowAllAction extends MenuAction {
     private AdStorageContract storage;
+    Scanner scanner = new Scanner(System.in);
 
    public ShowAllAction(AdStorageContract storage) {
        super("2: Show all ads");
@@ -21,10 +24,18 @@ public class ShowAllAction extends MenuAction {
            System.out.println("model.Ad list is empty");
            return;
        } else {
-           for (Ad ad : all) {
-               System.out.println(ad);
-           }
+           String answer = "y";
+
+           do {
+               System.out.println("Please enter page:");
+               int page = scanner.nextInt();
+               ViewHelper.printPage(all, page, 5);
+
+               System.out.println("Show more? y\\n");
+               answer = scanner.next();
+
+           } while (answer.equals("y"));
        }
-   }
+       }
    }
 

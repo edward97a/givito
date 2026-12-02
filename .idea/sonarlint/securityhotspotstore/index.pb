@@ -38,3 +38,13 @@ V
 &src/menuItemList/MenuItemProvider.java,7\6\7671c81dd4406ff0a6820a00435fbab85de93755
 P
  src/menuItemList/MenuAction.java,4\3\43767bb2cacdb2e3c1623fcd116b435e11ec5be6
+S
+#src/menuItemList/ShowAllAction.java,a\5\a5b120a692b0985dd994ebb5a4e042d84f9e7aa6
+8
+ads.json,6\e\6e49419fee5ee156cc16a18e2dde834d1335bb06
+Q
+!src/storage/JsonAdRepository.java,3\4\34a66bcc0be5cab8289a288b87fbad022d3d0b9e
+K
+src/storage/Repository.java,9\5\95b7f2169befc640e52ecd977c444926db7b374a
+R
+"src/storage/AdStorageContract.java,f\c\fcc640560cb4820669823a92fc634abffbb6ab9e
