@@ -26,6 +26,18 @@ public class JsonAdRepository implements AdStorageContract
    }
 
    @Override
+   public void deleteByCondition(AdPredicate condition) {
+       Iterator<Ad> it = adList.iterator();
+      while (it.hasNext()) {
+          Ad ad = it.next();
+          if (condition.test(ad)) {
+              adMap.remove(ad.getId());
+              it.remove();
+          }
+      }
+   }
+
+   @Override
    public List<Ad> getAllAds() {
        return unmodifiableList(adList);
    }

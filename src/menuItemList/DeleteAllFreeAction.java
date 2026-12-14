@@ -20,7 +20,8 @@ public class DeleteAllFreeAction extends MenuAction {
         System.out.println("Please confirm Y/N");
         String enteredValue = scanner.nextLine();
         if (enteredValue.equalsIgnoreCase("Y")) {
-            storage.deleteAllFreeAds();
+//            storage.deleteAllFreeAds();
+            storage.deleteByCondition(ad -> ad.getPrice() >= 0);
             System.out.println("Free ads are deleted");
         }
     }

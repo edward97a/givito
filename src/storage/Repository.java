@@ -16,4 +16,5 @@ public interface Repository<T, ID> {
     void deleteAllFreeAds();
     void saveAllAds(String filepath) throws IOException;
     void loadAllAds(String filepath);
+    void deleteByCondition(AdPredicate condition);
 }
