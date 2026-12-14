@@ -11,6 +11,7 @@ public interface Repository<T, ID> {
     List<Ad> getAllAds();
     Ad findById(int id) throws AdNotFoundException;
     List<Ad> findByTitle(String title);
+//    List<Ad> findByTitlePart(String title);
     boolean deleteById(int id);
     void deleteAllFreeAds();
     void saveAllAds(String filepath) throws IOException;

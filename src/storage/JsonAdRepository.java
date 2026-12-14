@@ -49,6 +49,7 @@ public class JsonAdRepository implements AdStorageContract
         }
         return result;
     }
+
     @Override
     public boolean deleteById(int id) {
        for (int i = 0; i <= adList.size() - 1; i++) {

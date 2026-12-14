@@ -1,7 +1,7 @@
 package model;
 import model.AdCategory;
 
-public class Ad {
+public class Ad implements Comparable<Ad> {
    private int id;
    private String title;
    private int price;
@@ -67,5 +67,10 @@ public class Ad {
    public String toString() {
 
       return "id: " + id + ", title: " + title + ", price: " + price + "$";
+   }
+
+   @Override
+   public int compareTo(Ad other) {
+      return Integer.compare(this.id, other.id);
    }
 }

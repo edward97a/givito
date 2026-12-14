@@ -17,6 +17,7 @@ public class MenuItemProvider {
       menuItemList.put(6, new LoadAdsAction(scanner, adStorageContract));
       menuItemList.put(7, new SaveAdsAction(scanner, adStorageContract));
       menuItemList.put(8, new DeleteAllFreeAction(scanner, adStorageContract));
+      menuItemList.put(9, new SortByPriceAction(scanner, adStorageContract));
       menuItemList.put(0, new ExitAction(scanner));
    }
 
